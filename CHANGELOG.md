@@ -4,6 +4,10 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [1.2.3] - 2026-12-19
+### Added
+- The factory presets are now exposed to the host as programs: DAWs and bridges (e.g. 32to64) can list and select them, and the chosen preset is remembered by the host. Nothing changes inside the plugin's own preset browser.
+
 ## [1.2.2] - 2026-11-22
 ### Fixed
 - Standalone: the maximise button no longer shrinks the window on startup; a maximised window now fits the screen, the interface fills it completely (no side borders) and the piano keyboard spans the full width.

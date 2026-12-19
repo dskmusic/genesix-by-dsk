@@ -307,6 +307,7 @@ void Preset::applyTo (GenesixProcessor& proc) const
         proc.setSample (std::move (s));
     }
     proc.currentMeta = meta;
+    proc.syncProgramFromMeta();
 }
 
 float Preset::similarity (const Preset& o) const
